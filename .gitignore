@@ -7,4 +7,5 @@
 !*.sql
 !*.txt
 !*.ini
+!*dll
 !*.gitignore
