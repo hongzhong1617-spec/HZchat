@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/解决方案项/">
+    <File Path="笔记.txt" />
+  </Folder>
+  <Project Path="server/server.vcxproj" Id="f1a2c4e3-4cee-46dd-8e44-9c408939e328" />
+  <Project Path="client/client.vcxproj" Id="c98c954e-a963-4819-9c74-e13f545f04f8" />
+</Solution>
