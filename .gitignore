@@ -1,6 +1,10 @@
 *
+!*.sln
+!*.vcxproj
 !*/
 !*.h
 !*.cpp
 !*.sql
+!*.txt
+!*.ini
 !*.gitignore
